@@ -1,5 +1,5 @@
 <a href="https://amansinghnp.com">
-  <img src="./assets/banner.svg" width="100%" alt="Aman Singh. Founding engineer at Gradstack. UTS graduate." />
+  <img src="./assets/postcard.webp" width="100%" alt="Airmail postcard from Aman Singh with Nepal and Sydney stamps. I build tools for earthquake data. A chart shows 1,536 earthquakes in the Nepal region since 1990 from USGS, with the M7.8 in 2015 the tallest." />
 </a>
 
 <p align="center">
