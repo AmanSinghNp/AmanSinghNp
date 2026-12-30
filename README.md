@@ -1,5 +1,8 @@
-<a href="https://amansinghnp.com">
-  <img src="./assets/postcard.webp" width="100%" alt="Airmail postcard from Aman Singh with Nepal and Sydney stamps. I build tools for earthquake data. A chart shows 1,536 earthquakes in the Nepal region since 1990 from USGS, with the M7.8 in 2015 the tallest." />
+<a href="https://github.com/AmanSinghNp/nepal-earthquake-severity-prediction">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/post/postcard-small.jpg" />
+    <img src="./assets/post/postcard.jpg" width="100%" alt="Aman Singh. I build tools for earthquake data. Postcard with Nepal and Sydney stamps. The chart shows 1,536 earthquakes in the Nepal region from 1990 to 2025, including a magnitude 7.8 event in 2015. Open the Nepal project." />
+  </picture>
 </a>
 
 <p align="center">
